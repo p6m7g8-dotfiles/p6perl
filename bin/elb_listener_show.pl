@@ -77,7 +77,7 @@ Display the listeners for this load-balancer [REQUIRED]
 
 Displays the requested listeners for the load balancer for humans
 
-=heaad1 AUTHOR
+=head1 AUTHOR
 
 Philip M. Gollucci E<lt><pgollucci@p6m7g8.com>E<gt>
 

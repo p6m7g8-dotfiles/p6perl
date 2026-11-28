@@ -92,7 +92,7 @@ Only deal with <cmd>
 
 Parses `aws help` manpages (poorly) and generates shell code for the services, cmds, and items.
 
-=heaad1 AUTHOR
+=head1 AUTHOR
 
 Philip M. Gollucci E<lt><pgollucci@p6m7g8.com>E<gt>
 
