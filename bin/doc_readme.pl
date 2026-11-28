@@ -77,7 +77,7 @@ Which module to work on [REQUIRED]
 
 Extract comment docs into README.md section
 
-=heaad1 AUTHOR
+=head1 AUTHOR
 
 Philip M. Gollucci E<lt><pgollucci@p6m7g8.com>E<gt>
 

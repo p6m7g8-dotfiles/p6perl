@@ -76,9 +76,9 @@ Which module to work on [REQUIRED]
 =head1 DESCRIPTION
 
 Parse ^p6_ functions
-Geneate #< ># docs, Update if existing
+Generate #< ># docs, Update if existing
 
-=heaad1 AUTHOR
+=head1 AUTHOR
 
 Philip M. Gollucci E<lt><pgollucci@p6m7g8.com>E<gt>
 
